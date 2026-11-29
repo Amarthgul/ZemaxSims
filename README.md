@@ -93,6 +93,9 @@ You might also be interested in another project of mine, which performs [scene i
 - Olympus Zuiko 24mm f/2 J Auto-W: US 3830559 Example 1
 - Olympus Zuiko 28mm f/2 Auto-W: US 3862794 Example 2
 - Olympus Zuiko 50mm f/1.2 Auto-S: US 4099843 Example 6 
+- Rodenstock Retina-Heligon 35mm f/5.6: DE 961136C
+- Rodenstock Retina-Heligon 50mm f/2: DE 1058759B
+- Rodenstock Retina-Heligon 80mm f/4: DE 1058759B
 - Schneider Retina‑Xenon C 35 mm f/4: DE 1029176B (EFL 100mm)
 - Schneider Retina‑Xenon C 35 mm f/5.6: US 2796002 Example 2 (EFL 100mm)
 - Schneider Retina‑Xenon C 50 mm f/2: DE 1016032 Beispiel A (EFL 100mm)

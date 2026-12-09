@@ -79,6 +79,7 @@ You might also be interested in another project of mine, which performs [scene i
 - MS Optics Hipolion 19mm f/8: pure guessing 
 - MS Optics Sonnetar 50mm f/1.1: pure guessing (only up to f/1.4)
 - MS Optics Sonnetar 73mm f/1.5: pure guessing 
+- Nikon L35AF 35mm f/2.8: US 4457596A Example 1 (EFL 100mm)
 - Nikon Nikkor 15mm f/5.6: JP 1973071634 Example 2
 - Nikon Nikkor 28mm f/2 Auto-N: US 3736049 Example 1 (rear optimized)
 - Nikon Nikkor 28mm f/2.8 AI-S: US 5917663 Example 2
@@ -96,11 +97,11 @@ You might also be interested in another project of mine, which performs [scene i
 - Rodenstock Retina-Heligon 35mm f/5.6: DE 961136C
 - Rodenstock Retina-Heligon 50mm f/2: DE 1255943B
 - Rodenstock Retina-Heligon 80mm f/4: DE 1058759B
-- Schneider Retina‑Xenon C 35 mm f/4: DE 1029176B (EFL 100mm)
-- Schneider Retina‑Xenon C 35 mm f/5.6: US 2796002 Example 2 (EFL 100mm)
-- Schneider Retina‑Xenon C 50 mm f/2: DE 1016032 Beispiel A (EFL 100mm)
-- Schneider Retina‑Xenon C 50 mm f/2.8: DE 1016032 Beispiel A (same lens, mechanically restricted diaphragm)
-- Schneider Retina‑Xenon C 80 mm f/4: DE 1047471 Beispiel B (EFL 100mm)
+- Schneider Retina-Xenon C 35 mm f/4: DE 1029176B (EFL 100mm)
+- Schneider Retina-Xenon C 35 mm f/5.6: US 2796002 Example 2 (EFL 100mm)
+- Schneider Retina-Xenon C 50 mm f/2: DE 1016032 Beispiel A (EFL 100mm)
+- Schneider Retina-Xenon C 50 mm f/2.8: DE 1016032 Beispiel A (same lens, mechanically restricted diaphragm)
+- Schneider Retina-Xenon C 80 mm f/4: DE 1047471 Beispiel B (EFL 100mm)
 - Schneider Xenar 50mm f/2.8: DE 753329 C (EFL 1mm) 	
 - Schneider Video-Xenon 75mm T2.1: DE 102012014955 Example 1 
 - Sigma 35mm f/1.4 DG HSM ART: JP 2014-048488 Example 3
@@ -139,6 +140,8 @@ You might also be interested in another project of mine, which performs [scene i
 - Zeiss Pro Tessar 35mm f/3.2: US 2844997A (EFL 1mm)
 - Zeiss Rollei Distagon 55mm f/4 (no patent found)
 - Zeiss Sonnar T 150mm f/4: US 2720140 Example 3 (EFL 1mm)
+- Zeiss Sonnar Rollei 40mm f/2.3: US 3994576A Example 8 (EFL 1mm)
+- Zeiss Sonnar Rollei 40mm f/2.8: US 3994576A Example 7 (EFL 1mm)
 - Zeiss Sonnar 50mm f/1.5 Opton Contax: US 2186621 Example 1
 - Zeiss Sonnar 50mm f/2 Opton Contax: US 2663221A Example 1
 - Zeiss Sonnar 50mm f/2.8 Opton Contax: US2562012A

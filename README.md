@@ -4,7 +4,7 @@ This repo is for hosting OpticStudio simulations of photographic lenses. Most of
 
 Some of the patents are from the [Optical Bench Hub](https://www.photonstophotos.net/GeneralTopics/Lenses/OpticalBench/OpticalBenchHub.htm) by William J. Claff. The rests are solicited by comparing the assignee, date, and desriptions. 
 
-You might also be interested in another project of mine, which performs [scene imaging simulation](https://github.com/Amarthgul/ISS), and the lenses here can be used in that applciation. 
+You might also be interested in another project of mine, which performs [scene imaging simulation](https://github.com/Amarthgul/ISS), and the lenses here can be used in that application. 
 
 ## List of lenses and their patents 
 
@@ -94,6 +94,8 @@ You might also be interested in another project of mine, which performs [scene i
 - Olympus Zuiko 24mm f/2 J Auto-W: US 3830559 Example 1
 - Olympus Zuiko 28mm f/2 Auto-W: US 3862794 Example 2
 - Olympus Zuiko 50mm f/1.2 Auto-S: US 4099843 Example 6 
+- Ricoh Pentax-M SMC 28mm f/2.8: US 4143945 Example 3
+- Ricoh Pentax-M SMC 40mm f/2.8: US 4154509 Example 1
 - Rodenstock Retina-Heligon 35mm f/5.6: DE 961136C
 - Rodenstock Retina-Heligon 50mm f/2: DE 1255943B
 - Rodenstock Retina-Heligon 80mm f/4: DE 1058759B

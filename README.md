@@ -127,15 +127,16 @@ You might also be interested in another project of mine, which performs [scene i
 - Zeiss Biotar 50mm f/1.4: US 1786916 Example 2 (EFL 100mm)
 - Zeiss Biotar 58mm f/2: DRP 591304 (no document found)
 - Zeiss Distagon T 25mm f2.8 Contax: DE 1250153 Example 2
-- Zeiss Distagon 60mm f/5.6: CH 321571 Example 1
+- Zeiss Hasselblad Biogon CF 38mm f/4.5: US2721499 Example 2 (EFL 100mm)
 - Zeiss Hasselblad Distagon C 40mm f/4: US3864026 Example 1 (EFL 1mm) 
 - Zeiss Hasselblad Distagon C 50mm f/4: DE1250153 Example 4 (EFL 1mm) 
+- Zeiss Hasselblad Distagon 60mm f/5.6: CH 321571 Example 1
 - Zeiss Hasselblad Planar C 80mm f/2.8: US 2724994A Example 1 (EFL 100mm)
 - Zeiss Hasselblad Planar CF 80mm f/2.8 : US 3051053 (EFL 1mm) (Breger ver.)
 - Zeiss Hasselblad Planar CF 100mm f/3.5: US2799207 Example 3 (EFL 1mm)
 - Zeiss Hasselblad Sonnar CF 150mm f/4: US 2720140 Example 3 (EFL 1mm)
 - Zeiss Hasselblad Sonnar CFE Superachromat 250mm f/5.6 : US 3883229 Example 3 
-- Zeiss Hasselblad Tele-Tessar 500mm f8: US 3134841A (EFL 1mm)
+- Zeiss Hasselblad Tele-Tessar C 500mm f8: US 3134841A (EFL 1mm)
 - Zeiss Hologon 15mm f/8: DE 1241637 Example 1 
 - Zeiss Ikon Ernostar: DE 458499C 
 - Zeiss Milvus Distagon 50mm f/1.4: JP 2011107450A Example 1

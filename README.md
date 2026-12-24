@@ -128,6 +128,14 @@ You might also be interested in another project of mine, which performs [scene i
 - Zeiss Biotar 58mm f/2: DRP 591304 (no document found)
 - Zeiss Distagon T 25mm f2.8 Contax: DE 1250153 Example 2
 - Zeiss Distagon 60mm f/5.6: CH 321571 Example 1
+- Zeiss Hasselblad Distagon C 40mm f/4: US3864026 Example 1 (EFL 1mm) 
+- Zeiss Hasselblad Distagon C 50mm f/4: DE1250153 Example 4 (EFL 1mm) 
+- Zeiss Hasselblad Planar C 80mm f/2.8: US 2724994A Example 1 (EFL 100mm)
+- Zeiss Hasselblad Planar CF 80mm f/2.8 : US 3051053 (EFL 1mm) (Breger ver.)
+- Zeiss Hasselblad Planar CF 100mm f/3.5: US2799207 Example 3 (EFL 1mm)
+- Zeiss Hasselblad Sonnar CF 150mm f/4: US 2720140 Example 3 (EFL 1mm)
+- Zeiss Hasselblad Sonnar CFE Superachromat 250mm f/5.6 : US 3883229 Example 3 
+- Zeiss Hasselblad Tele-Tessar 500mm f8: US 3134841A (EFL 1mm)
 - Zeiss Hologon 15mm f/8: DE 1241637 Example 1 
 - Zeiss Ikon Ernostar: DE 458499C 
 - Zeiss Milvus Distagon 50mm f/1.4: JP 2011107450A Example 1
@@ -135,20 +143,15 @@ You might also be interested in another project of mine, which performs [scene i
 - Zeiss Planar 50mm f/2 Bessamatic: US 2927507A (EFL 100mm)
 - Zeiss Planar 50mm f/2 Contarex: US 2777362A Example 4 (EFL 100mm)
 - Zeiss Planar Rudolph: US 583336 (EFL 1mm)
-- Zeiss Planar 80mm f/2.8: US 2724994A Example 1 (EFL 100mm)
-- Zeiss Planar 80mm f/2.8 (Breger ver.): US 3051053 (EFL 1mm)
 - Zeiss Planar 85mm f/1.4 (1973) (no patent found)
 - Zeiss Planar 85mm f/1.4 Contarex: US 3948584A Example 4 (EFL 1mm). 
 - Zeiss Planar T 50mm f/1.4: US 3874771 Example 5 (EFL 100mm)
 - Zeiss Pro Tessar 35mm f/3.2: US 2844997A (EFL 1mm)
 - Zeiss Rollei Distagon 55mm f/4 (no patent found)
-- Zeiss Sonnar T 150mm f/4: US 2720140 Example 3 (EFL 1mm)
 - Zeiss Sonnar Rollei 40mm f/2.3: US 3994576A Example 8 (EFL 1mm)
 - Zeiss Sonnar Rollei 40mm f/2.8: US 3994576A Example 7 (EFL 1mm)
 - Zeiss Sonnar 50mm f/1.5 Opton Contax: US 2186621 Example 1
 - Zeiss Sonnar 50mm f/2 Opton Contax: US 2663221A Example 1
 - Zeiss Sonnar 50mm f/2.8 Opton Contax: US2562012A
-- Zeiss Tele-Tessar 500mm f8: US 3134841A (EFL 1mm)
-- Zeiss Sonnar Superachromat 250mm f/5.6 CFE: US 3883229 Example 3 
 - Zeiss Tessar 50mm f/3.5: GB 673358 
 - Zhongyi Mitakon 50mm f/0.95 (M mount version): CN 111965793 Example 1
